@@ -12,4 +12,4 @@ Simple Python cybersecurity tool to check password strength.
 python main.py
 
 ## Author
-Mohamed – Cyber Security Enthusiast
+mohap – Cyber Security Enthusiast
